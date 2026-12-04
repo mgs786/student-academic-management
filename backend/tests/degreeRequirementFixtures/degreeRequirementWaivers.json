@@ -1,0 +1,66 @@
+[{
+  "_id": {
+    "$oid": "692a9fe65f3853fa4e3efd4e"
+  },
+  "student": {
+    "$oid": "6930c67df365ba044213be04"
+  },
+  "registrar": {
+    "ref": {
+      "$oid": "692a9f99185e63d023c60555"
+    },
+    "name": {
+      "first": "Ralph",
+      "last": "Randall"
+    },
+    "_id": {
+      "$oid": "692a9fe65f3853fa4e3efd4f"
+    }
+  },
+  "waivedCourse": {
+    "subject": "AMS",
+    "courseNum": 210
+  },
+  "term": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "createdAt": {
+    "$date": "2025-11-29T07:25:26.170Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692adf5ab8e443d2dde237a7"
+  },
+  "student": {
+    "$oid": "6930c67ef365ba044213be45"
+  },
+  "registrar": {
+    "ref": {
+      "$oid": "692a9f99185e63d023c60555"
+    },
+    "name": {
+      "first": "Ralph",
+      "last": "Randall"
+    },
+    "_id": {
+      "$oid": "692adf5ab8e443d2dde237a8"
+    }
+  },
+  "waivedCourse": {
+    "subject": "BIO",
+    "courseNum": 484
+  },
+  "term": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "createdAt": {
+    "$date": "2025-11-29T11:56:10.405Z"
+  },
+  "__v": 0
+}]

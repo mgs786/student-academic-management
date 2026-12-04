@@ -1,0 +1,15 @@
+testUsers.yaml
+students.yaml
+students.json
+degreeRequirements.json
+degreeRequirementWaivers.json
+courses.json
+classes.json
+
+# YAML files provided on Google Classroom
+graduation_requirements.yaml
+rooms1.yaml
+users1.yaml
+users2.yaml
+academic_calendar_Fall2025.yaml
+academic_calendar_Spring2026.yaml

@@ -1,0 +1,68 @@
+programs:
+  - name: Computer Science
+    type: major
+    restricted: true
+    collegeAcronym: CEAS
+    subject: CSE
+  - name: Computer Science
+    type: minor
+    restricted: true
+    collegeAcronym: CEAS
+    subject: CSE
+  - name: Applied Mathematics and Statistics
+    type: major
+    restricted: true
+    collegeAcronym: CEAS
+    subject: AMS
+  - name: Applied Mathematics and Statistics
+    type: minor
+    restricted: true
+    collegeAcronym: CEAS
+    subject: AMS
+  - name: Biology
+    type: major
+    restricted: false
+    collegeAcronym: CAS
+    subject: BIO
+  - name: Biology
+    type: minor
+    restricted: false
+    collegeAcronym: CAS
+    subject: BIO
+  - name: Political Science
+    type: major
+    restricted: false
+    collegeAcronym: CAS
+    subject: POL
+  - name: Political Science
+    type: minor
+    restricted: false
+    collegeAcronym: CAS
+    subject: POL
+  - name: Psychology
+    type: major
+    restricted: false
+    collegeAcronym: CAS
+    subject: PSY
+  - name: Psychology
+    type: minor
+    restricted: false
+    collegeAcronym: CAS
+    subject: PSY
+  - name: Economics
+    type: major
+    restricted: false
+    collegeAcronym: CAS
+    subject: ECO
+  - name: Economics
+    type: minor
+    restricted: false
+    collegeAcronym: CAS
+    subject: ECO
+areaOfInterests:
+  - name: Computer Science
+    collegeAcronym: CEAS
+    subject: CSE
+  - name: Applied Mathematics and Statistics
+    collegeAcronym: CEAS
+    subject: AMS

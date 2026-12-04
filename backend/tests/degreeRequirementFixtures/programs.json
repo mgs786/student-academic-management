@@ -1,0 +1,110 @@
+[{
+  "_id": {
+    "$oid": "6911ed7dd6ad628ebef6428f"
+  },
+  "degree": "BS",
+  "name": "CSE",
+  "type": "major",
+  "__v": 0,
+  "collegeAcronym": "CEAS",
+  "restricted": true
+},
+{
+  "_id": {
+    "$oid": "6911ed7dd6ad628ebef6428e"
+  },
+  "degree": null,
+  "name": "CSE",
+  "type": "minor",
+  "__v": 0,
+  "collegeAcronym": "CEAS",
+  "restricted": true
+},
+{
+  "_id": {
+    "$oid": "6911ed7dd6ad628ebef64290"
+  },
+  "degree": null,
+  "name": "AMS",
+  "type": "minor",
+  "__v": 0,
+  "collegeAcronym": "CEAS",
+  "restricted": true
+},
+{
+  "_id": {
+    "$oid": "6911ed7dd6ad628ebef64291"
+  },
+  "degree": "BS",
+  "type": "major",
+  "name": "AMS",
+  "__v": 0,
+  "collegeAcronym": "CEAS",
+  "restricted": true
+},
+{
+  "_id": {
+    "$oid": "6911ed7ed6ad628ebef64292"
+  },
+  "degree": null,
+  "name": "BIO",
+  "type": "minor",
+  "__v": 0,
+  "collegeAcronym": "CAS",
+  "restricted": false
+},
+{
+  "_id": {
+    "$oid": "6911ed7ed6ad628ebef64293"
+  },
+  "degree": "BA",
+  "name": "BIO",
+  "type": "major",
+  "__v": 0,
+  "collegeAcronym": "CAS",
+  "restricted": false
+},
+{
+  "_id": {
+    "$oid": "6911ed7ed6ad628ebef64294"
+  },
+  "degree": null,
+  "name": "POL",
+  "type": "minor",
+  "__v": 0,
+  "collegeAcronym": "CAS",
+  "restricted": false
+},
+{
+  "_id": {
+    "$oid": "6911ed7ed6ad628ebef64295"
+  },
+  "degree": "BA",
+  "type": "major",
+  "name": "POL",
+  "__v": 0,
+  "collegeAcronym": "CAS",
+  "restricted": false
+},
+{
+  "_id": {
+    "$oid": "6911ed7ed6ad628ebef64296"
+  },
+  "degree": "BA",
+  "name": "PSY",
+  "type": "major",
+  "__v": 0,
+  "collegeAcronym": "CAS",
+  "restricted": false
+},
+{
+  "_id": {
+    "$oid": "6911ed7ed6ad628ebef64297"
+  },
+  "degree": "BA",
+  "type": "major",
+  "name": "ECO",
+  "__v": 0,
+  "collegeAcronym": "CAS",
+  "restricted": false
+}]

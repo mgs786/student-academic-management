@@ -1,0 +1,108 @@
+majorAdmissionRequirements:
+  - major: CSE
+    degree: BS
+    version: { semester: Fall, year: 2024 }
+    associatedCollege: CEAS
+    restricted: true
+    minCumGpa: 3.00
+    courseRequirements:
+      - minGradeRequired: B-
+        numCoursesRequired: -1
+        courses:
+          - subject: CSE
+            courseNum: 114
+          - subject: CSE
+            courseNum: 214
+          - subject: CSE
+            courseNum: 215
+    minGpaRequirement:
+      minGpa: 3.20
+      courses:
+        - subject: CSE
+          courseNum: 114
+        - subject: CSE
+          courseNum: 214
+        - subject: CSE
+          courseNum: 215
+  - major: AMS
+    degree: BS
+    version: { semester: Fall, year: 2025 }
+    associatedCollege: CEAS
+    restricted: true
+    minCumGpa: null
+    courseRequirements:
+      - minGradeRequired: B-
+        numCoursesRequired: 1
+        courses:
+          - subject: AMS
+            courseNum: 210
+          - subject: MAT
+            courseNum: 211
+      - minGradeRequired: B-
+        numCoursesRequired: 1
+        courses:
+          - subject: AMS
+            courseNum: 261
+          - subject: MAT
+            courseNum: 203
+    minGpaRequirement:
+      minGpa: 2.80
+      courses:
+        - subject: MAT
+          courseNum: 125
+        - subject: MAT
+          courseNum: 126
+        - subject: MAT
+          courseNum: 127
+        - subject: MAT
+          courseNum: 131
+        - subject: MAT
+          courseNum: 132
+        - subject: MAT
+          courseNum: 203
+        - subject: AMS
+          courseNum: 151
+        - subject: AMS
+          courseNum: 161
+        - subject: AMS
+          courseNum: 261
+        - subject: MAT
+          courseNum: 211
+        - subject: AMS
+          courseNum: 210
+
+minorAdmissionRequirements:
+  - minor: CSE
+    version: { semester: Fall, year: 2024 }
+    associatedCollege: CEAS
+    restricted: true
+    minCumGpa: 3.00
+    courseRequirements:
+      - minGradeRequired: B-
+        numCoursesRequired: -1
+        courses:
+          - subject: CSE
+            courseNum: 114
+      - minGradeRequired: B-
+        numCoursesRequired: 1
+        courses:
+          - subject: CSE
+            courseNum: 214
+          - subject: CSE
+            courseNum: 215
+    minGpaRequirement:
+      minGpa: 3.20
+      courses:
+        - subject: CSE
+          courseNum: 114
+        - subject: CSE
+          courseNum: 214
+        - subject: CSE
+          courseNum: 215
+  - minor: AMS
+    version: { semester: Fall, year: 2025 }
+    associatedCollege: CEAS
+    restricted: true
+    minCumGpa: null
+    courseRequirements: []
+    minGpaRequirement: null

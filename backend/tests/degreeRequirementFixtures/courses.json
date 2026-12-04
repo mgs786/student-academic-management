@@ -1,0 +1,2350 @@
+[{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed169"
+  },
+  "title": "Introduction to Object-Oriented Programming",
+  "subject": "CSE",
+  "courseNum": 114,
+  "description": "An introduction to procedural and object-oriented programming methodology. Topics include program structure, conditional and iterative programming, procedures, arrays and records, object classes, encapsulation, information hiding, inheritance, polymorphism, file I/O, and exceptions. Includes required laboratory. This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "TECH",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ea8b9c3c3a145768ed16a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614599b55f1ea66488b0"
+  },
+  "title": "Introduction to Object-Oriented Programming",
+  "subject": "CSE",
+  "courseNum": 114,
+  "description": "An introduction to procedural and object-oriented programming methodology. Topics include program structure, conditional and iterative programming, procedures, arrays and records, object classes, encapsulation, information hiding, inheritance, polymorphism, file I/O, and exceptions. Includes required laboratory. This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "TECH",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "692a614599b55f1ea66488b1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed170"
+  },
+  "title": "Foundations of Computer Science: Honors",
+  "subject": "CSE",
+  "courseNum": 150,
+  "description": "Introduction to the logical and mathematical foundations of computer science for computer science honors students. Topics include functions, relations, and sets; recursion and functional programming; basic logic; and mathematical induction and other proof techniques.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614599b55f1ea66488b7"
+  },
+  "title": "Foundations of Computer Science: Honors",
+  "subject": "CSE",
+  "courseNum": 150,
+  "description": "Introduction to the logical and mathematical foundations of computer science for computer science honors students. Topics include functions, relations, and sets; recursion and functional programming; basic logic; and mathematical induction and other proof techniques.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed189"
+  },
+  "title": "Data Structures",
+  "subject": "CSE",
+  "courseNum": 214,
+  "description": "An extension of programming methodology to data storage and manipulation on complex data sets. Topics include: programming and applications of data structures; stacks, queues, lists, binary trees, heaps, priority queues, balanced trees and graphs. Recursive programming is heavily utilized. Fundamental sorting and searching algorithms are examined along with informal efficiency comparisons.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 114,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614599b55f1ea66488d0"
+  },
+  "title": "Data Structures",
+  "subject": "CSE",
+  "courseNum": 214,
+  "description": "An extension of programming methodology to data storage and manipulation on complex data sets. Topics include: programming and applications of data structures; stacks, queues, lists, binary trees, heaps, priority queues, balanced trees and graphs. Recursive programming is heavily utilized. Fundamental sorting and searching algorithms are examined along with informal efficiency comparisons.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 114,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed18c"
+  },
+  "title": "Foundations of Computer Science",
+  "subject": "CSE",
+  "courseNum": 215,
+  "description": "Introduction to the logical and mathematical foundations of computer science. Topics include functions, relations, and sets; recursion; elementary logic; and mathematical induction and other proof techniques. Not for credit in addition to CSE 113 .",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 151,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 125,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 131,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614599b55f1ea66488d3"
+  },
+  "title": "Foundations of Computer Science",
+  "subject": "CSE",
+  "courseNum": 215,
+  "description": "Introduction to the logical and mathematical foundations of computer science. Topics include functions, relations, and sets; recursion; elementary logic; and mathematical induction and other proof techniques. Not for credit in addition to CSE 113 .",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 151,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 125,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 131,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed18f"
+  },
+  "title": "Programming Abstractions",
+  "subject": "CSE",
+  "courseNum": 216,
+  "description": "Intermediate-level programming concepts and paradigms, including functional programming, object-orientation, basics of type systems, memory management, program and data abstractions, parameter passing, modularity, and parallel programming. Includes weekly recitations, which provide students with experience in the practice of programming in a variety of high-level languages.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614599b55f1ea66488d6"
+  },
+  "title": "Programming Abstractions",
+  "subject": "CSE",
+  "courseNum": 216,
+  "description": "Intermediate-level programming concepts and paradigms, including functional programming, object-orientation, basics of type systems, memory management, program and data abstractions, parameter passing, modularity, and parallel programming. Includes weekly recitations, which provide students with experience in the practice of programming in a variety of high-level languages.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed192"
+  },
+  "title": "Systems Fundamentals I",
+  "subject": "CSE",
+  "courseNum": 220,
+  "description": "Introduces systems-level programming concepts using the C language and assembly language, and explores the correspondence of programming constructs in these languages. Topics include internal data representation, basic instructions and control structures, bitwise operations, arithmetic operations, memory management, pointers, function calls and parameter passing, linking and loading. Included is an overview of foundational topics in computer architecture, organization and networks.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614599b55f1ea66488d9"
+  },
+  "title": "Systems Fundamentals I",
+  "subject": "CSE",
+  "courseNum": 220,
+  "description": "Introduces systems-level programming concepts using the C language and assembly language, and explores the correspondence of programming constructs in these languages. Topics include internal data representation, basic instructions and control structures, bitwise operations, arithmetic operations, memory management, pointers, function calls and parameter passing, linking and loading. Included is an overview of foundational topics in computer architecture, organization and networks.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed1a3"
+  },
+  "title": "History of Computing",
+  "subject": "CSE",
+  "courseNum": 301,
+  "description": "A study of the history of computational devices from the early ages through the end of the 20th century. Topics include needs for computation in ancient times, development of computational models and devices through the 1800’s and early 1900’s, World War II and the development of the first modern computer, and early uses in business. Creation of programming languages and the microchip. Societal changes in computer usage due to the microcomputer, emergence of the Internet, the World Wide Web, and mobile computing. Legal and social impacts of modern computing. Cannot be used as a technical elective for the CSE major or minor.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U2"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea66488ea"
+  },
+  "title": "History of Computing",
+  "subject": "CSE",
+  "courseNum": 301,
+  "description": "A study of the history of computational devices from the early ages through the end of the 20th century. Topics include needs for computation in ancient times, development of computational models and devices through the 1800’s and early 1900’s, World War II and the development of the first modern computer, and early uses in business. Creation of programming languages and the microchip. Societal changes in computer usage due to the microcomputer, emergence of the Internet, the World Wide Web, and mobile computing. Legal and social impacts of modern computing. Cannot be used as a technical elective for the CSE major or minor.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U2"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed1c3"
+  },
+  "title": "Social, Legal, and Ethical Issues in Computing",
+  "subject": "CSE",
+  "courseNum": 312,
+  "description": "This course deals with the impact of computers on us as individuals and on our society. Rapid changes in computing technology and in our use of that technology have changed the ways we work, play, and interact with other people. These changes have created a flood of new social, legal and ethical issues that demand critical examination.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U3",
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "CER",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed1c4"
+      }
+    },
+    {
+      "sbc": "ESI",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed1c5"
+      }
+    },
+    {
+      "sbc": "STAS",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "69211914d51b465ae1aeb338"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea664890a"
+  },
+  "title": "Social, Legal, and Ethical Issues in Computing",
+  "subject": "CSE",
+  "courseNum": 312,
+  "description": "This course deals with the impact of computers on us as individuals and on our society. Rapid changes in computing technology and in our use of that technology have changed the ways we work, play, and interact with other people. These changes have created a flood of new social, legal and ethical issues that demand critical examination.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U3",
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "CER",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "692a614699b55f1ea664890b"
+      }
+    },
+    {
+      "sbc": "ESI",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "692a614699b55f1ea664890c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed1c8"
+  },
+  "title": "Fundamentals of Software Development",
+  "subject": "CSE",
+  "courseNum": 316,
+  "description": "Introduction to systematic design, development and testing of software systems, including event-driven programming, information management, databases, principles and practices for secure computing, and version control. Students apply these skills in the construction of large, robust programs.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 216,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 260,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 307,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "ESI",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed1c9"
+      }
+    },
+    {
+      "sbc": "EXP+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed1ca"
+      }
+    },
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed1cb"
+      }
+    },
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed1cc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea664890f"
+  },
+  "title": "Fundamentals of Software Development",
+  "subject": "CSE",
+  "courseNum": 316,
+  "description": "Introduction to systematic design, development and testing of software systems, including event-driven programming, information management, databases, principles and practices for secure computing, and version control. Students apply these skills in the construction of large, robust programs.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 216,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 260,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 307,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "ESI",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648910"
+      }
+    },
+    {
+      "sbc": "EXP+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648911"
+      }
+    },
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648912"
+      }
+    },
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648913"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed1cf"
+  },
+  "title": "Systems Fundamentals II",
+  "subject": "CSE",
+  "courseNum": 320,
+  "description": "This course introduces essential concepts of operating systems, compilers, concurrency, and performance analysis, focused around several cross-cutting examples, such as memory management, error handling, and threaded programming. In this course, operating systems concepts are considered from the point of view of the application programmer, and the focus is on APIs for interacting with an operating system. A companion course, CSE 306 , considers operating systems from the point of view of the OS kernel implementer.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 220,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea6648916"
+  },
+  "title": "Systems Fundamentals II",
+  "subject": "CSE",
+  "courseNum": 320,
+  "description": "This course introduces essential concepts of operating systems, compilers, concurrency, and performance analysis, focused around several cross-cutting examples, such as memory management, error handling, and threaded programming. In this course, operating systems concepts are considered from the point of view of the application programmer, and the focus is on APIs for interacting with an operating system. A companion course, CSE 306 , considers operating systems from the point of view of the OS kernel implementer.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 220,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed1ed"
+  },
+  "title": "Scripting Languages",
+  "subject": "CSE",
+  "courseNum": 337,
+  "description": "Scripting languages are widely used in the IT industry. Programming with scripting languages, also known as scripting, has several advantages compared to programming with other types of languages in that scripts facilitate rapid program development; can automate high-level jobs or tasks very effectively; and can be used to compose various software components, even binaries, into more complex and powerful applications. This course introduces the principles of scripting, covers one or two selected scripting languages in depth, and illustrates the advanced use of scripting by extensive case studies in application areas such as system administration, web application development, graphical user interface development, and text processing.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U3",
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 260,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea6648934"
+  },
+  "title": "Scripting Languages",
+  "subject": "CSE",
+  "courseNum": 337,
+  "description": "Scripting languages are widely used in the IT industry. Programming with scripting languages, also known as scripting, has several advantages compared to programming with other types of languages in that scripts facilitate rapid program development; can automate high-level jobs or tasks very effectively; and can be used to compose various software components, even binaries, into more complex and powerful applications. This course introduces the principles of scripting, covers one or two selected scripting languages in depth, and illustrates the advanced use of scripting by extensive case studies in application areas such as system administration, web application development, graphical user interface development, and text processing.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U3",
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 260,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed1f3"
+  },
+  "title": "Introduction to Data Science",
+  "subject": "CSE",
+  "courseNum": 351,
+  "description": "This multidisciplinary course introduces both theoretical concepts and practical approaches to extract knowledge from data. Topics include linear algebra, probability, statistics, machine learning, and programming. Using large data sets collected from real-world problems in areas of science, technology, and medicine, we introduce how to preprocess data, identify the best model that describes the data, make predictions, evaluate the results, and finally report the results using proper visualization methods. This course also teaches state-of-the art tools for data analysis, such as Python and its scientific libraries.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 260,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 310,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea664893a"
+  },
+  "title": "Introduction to Data Science",
+  "subject": "CSE",
+  "courseNum": 351,
+  "description": "This multidisciplinary course introduces both theoretical concepts and practical approaches to extract knowledge from data. Topics include linear algebra, probability, statistics, machine learning, and programming. Using large data sets collected from real-world problems in areas of science, technology, and medicine, we introduce how to preprocess data, identify the best model that describes the data, make predictions, evaluate the results, and finally report the results using proper visualization methods. This course also teaches state-of-the art tools for data analysis, such as Python and its scientific libraries.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 214,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CSE",
+        "courseNum": 260,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 310,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed20c"
+  },
+  "title": "Web Security",
+  "subject": "CSE",
+  "courseNum": 361,
+  "description": "This course will cover all aspects of web security, including browser security, web server security, and web application security. Topics include: SOP and JavaScript; application and protocol vulnerabilities; probing, surveillance, and tracking; penetration testing; modern social engineering techniques; monetary incentives and monetization.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 220,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea6648953"
+  },
+  "title": "Web Security",
+  "subject": "CSE",
+  "courseNum": 361,
+  "description": "This course will cover all aspects of web security, including browser security, web server security, and web application security. Topics include: SOP and JavaScript; application and protocol vulnerabilities; probing, surveillance, and tracking; penetration testing; modern social engineering techniques; monetary incentives and monetization.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 220,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8bac3c3a145768ed239"
+  },
+  "title": "Software Engineering",
+  "subject": "CSE",
+  "courseNum": 416,
+  "description": "Introduces the basic concepts and modern tools and techniques of software engineering. Emphasizes the development of reliable and maintainable software via system requirements and specifications, software design methodologies including object-oriented design, implementation, integration, and testing; software project management; life-cycle documentation; software maintenance; and consideration of human factor issues.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 316,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "ESI",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed23a"
+      }
+    },
+    {
+      "sbc": "EXP+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed23b"
+      }
+    },
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed23c"
+      }
+    },
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "691ea8bac3c3a145768ed23d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a614699b55f1ea6648980"
+  },
+  "title": "Software Engineering",
+  "subject": "CSE",
+  "courseNum": 416,
+  "description": "Introduces the basic concepts and modern tools and techniques of software engineering. Emphasizes the development of reliable and maintainable software via system requirements and specifications, software design methodologies including object-oriented design, implementation, integration, and testing; software project management; life-cycle documentation; software maintenance; and consideration of human factor issues.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Spring",
+    "semesterOrder": 1,
+    "year": 2026
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 316,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "ESI",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648981"
+      }
+    },
+    {
+      "sbc": "EXP+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648982"
+      }
+    },
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648983"
+      }
+    },
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": true,
+      "_id": {
+        "$oid": "692a614699b55f1ea6648984"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b8c3c3a145768ed063"
+  },
+  "title": "Fundamentals of Biology: Organisms to Ecosystems",
+  "subject": "BIO",
+  "courseNum": 201,
+  "description": "An introduction to the major concepts in evolution, ecology, and biodiversity at the genetic, organismal, community, and ecosystem levels. Topics are presented in relation to five overall themes: Nature and Process of Science, Evolution, Information Flow, Systems, and Structure-Function. This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [
+    [
+      {
+        "subject": "MAT",
+        "courseNum": 123,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SNW",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ea8b8c3c3a145768ed064"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b8c3c3a145768ed088"
+  },
+  "title": "Cell Biology",
+  "subject": "BIO",
+  "courseNum": 310,
+  "description": "The cell is studied as the unit of structure, biochemical activity, genetic control, and differentiation. The principles of biochemistry and genetics are applied to an understanding of nutrition, growth, and development.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "BIO",
+        "courseNum": 202,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "BIO",
+        "courseNum": 203,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "CHE",
+        "courseNum": 321,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CHE",
+        "courseNum": 331,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CHE",
+        "courseNum": 341,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b8c3c3a145768ed0b0"
+  },
+  "title": "Computational Modeling of Physiological Systems",
+  "subject": "BIO",
+  "courseNum": 332,
+  "description": "Introduces students to the fundamental principles underlying computational modeling of complex physiological systems. A major focus of the course will be on the process by which a model of a biological system is developed. Students will be introduced to the mathematical methods required for the modeling of complex systems (including stochastic processes and both temporal and spatial dynamics) as well as to tools for computational simulation. Roughly one half of the class will focus on models for general cellular physiology, while the remaining half will focus on the development of higher-level models of a particular physiological system (for example, the neurobiological systems underlying learning).",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "MAT",
+        "courseNum": 127,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 132,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "AMS",
+        "courseNum": 161,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "BIO",
+        "courseNum": 202,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "BIO",
+        "courseNum": 203,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CHE",
+        "courseNum": 132,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "CHE",
+        "courseNum": 331,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "PHY",
+        "courseNum": 127,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "PHY",
+        "courseNum": 132,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ea8b9c3c3a145768ed122"
+  },
+  "title": "Readings in Neurobiology and Physiology",
+  "subject": "BIO",
+  "courseNum": 446,
+  "description": "Tutorial readings in the biological sciences.",
+  "credits": [
+    1
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": true,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "ESI",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ea8b9c3c3a145768ed123"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab908448310756e31cca1"
+  },
+  "title": "Molecular Science I",
+  "subject": "CHE",
+  "courseNum": 152,
+  "description": "This is the initial course of the three-semester Molecular Science sequence CHE 152/ CHE 331 / CHE 332 . The topics covered in CHE 152 include atomic and molecular structure, chemical bonding, thermodynamics, equilibrium and aqueous chemistry, electrochemistry, kinetics and basics of organic chemistry. Students will be placed into CHE 152 based on their performance in the Online Chemistry Placement and Preparation (OCPP) process or upon receipt of a score of 4 or 5 in AP chemistry. (Such students cannot enroll in any of the courses CHE 129 / CHE 130 , CHE 131 , or CHE 132 ). May not be taken for credit in addition to CHE 129 , CHE 131 , or CHE 132 . Three lecture hours and one 80-minute workshop per week.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "MAT",
+        "courseNum": 131,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "MAT",
+        "courseNum": 125,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 151,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SNW",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab908448310756e31cca2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab908448310756e31cca5"
+  },
+  "title": "Molecular Science Laboratory I",
+  "subject": "CHE",
+  "courseNum": 154,
+  "description": "Designed to familiarize students with chemical and physical properties of substances, techniques of quantitative chemistry, and aspects of scientific methodology. Four hours of lab per week. CHE 154 may not be taken for credit in addition to CHE 134 .",
+  "credits": [
+    2
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [
+    [
+      {
+        "subject": "CHE",
+        "courseNum": 152,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab908448310756e31ccc4"
+  },
+  "title": "Organic Chemistry I",
+  "subject": "CHE",
+  "courseNum": 321,
+  "description": "An introduction to the structure, reactivity, and properties of organic compounds is presented using modern views of chemical bonding. These fundamental ideas are applied to topics ranging from synthetic chemistry to complex functional structures such as lipid bilayers. CHE 321 may not be taken for credit in addition to CHE 331 . This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CHE",
+        "courseNum": 132,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab908448310756e31ccc5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab908448310756e31ccc8"
+  },
+  "title": "Organic Chemistry IIA",
+  "subject": "CHE",
+  "courseNum": 322,
+  "description": "Discussion of the structure, reactivity, and properties of organic compounds introduced in CHE 321 is continued. The chemistry of substances important in biology, medicine, and technology is emphasized. CHE 322 may not be taken for credit in addition to CHE 332 . This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CHE",
+        "courseNum": 321,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab90b448310756e31d2b7"
+  },
+  "title": "Classical Physics I",
+  "subject": "PHY",
+  "courseNum": 131,
+  "description": "First part of a two-semester physics sequence for physical-sciences or engineering majors who have a strong mathematics background and are ready for a fast learning pace. It covers mechanics, wave motion, kinetic theory, and thermodynamics. Calculus is used concurrently with its development in MAT 131 . Three lecture hours and one recitation hour per week. The Laboratory component, PHY 133 (Lab 1), could be taken concurrently. Not for credit in addition to PHY 121 , PHY 125 , or PHY 141 . Advanced Placement Physics or a very strong course in high school Physics is recommended. This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SNW",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab90b448310756e31d2b8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab90b448310756e31d2bf"
+  },
+  "title": "Classical Physics Laboratory I",
+  "subject": "PHY",
+  "courseNum": 133,
+  "description": "Two and one half hours of laboratory per week that corresponds to the content of PHY 131 or PHY 125 PHY 126 . This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    1
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab905448310756e31c9ce"
+  },
+  "title": "Applied Linear Algebra",
+  "subject": "AMS",
+  "courseNum": 210,
+  "description": "An introduction to the theory and use of vectors and matrices. Matrix theory including systems of linear equations. Theory of Euclidean and abstract vector spaces. Eigenvectors and eigenvalues. Linear transformations. May not be taken for credit in addition to MAT 211 .",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 151,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 131,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab905448310756e31c9cf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab905448310756e31c9d6"
+  },
+  "title": "Writing in Applied Mathematics",
+  "subject": "AMS",
+  "courseNum": 300,
+  "description": "See Requirements for the Major in Applied Mathematics and Statistics , Upper Division Writing Requirement.",
+  "credits": [
+    1
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U3",
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "WRT",
+        "courseNum": 102,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SPK",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab905448310756e31c9d7"
+      }
+    },
+    {
+      "sbc": "WRTD",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab905448310756e31c9d8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab905448310756e31c9db"
+  },
+  "title": "Finite Mathematical Structures",
+  "subject": "AMS",
+  "courseNum": 301,
+  "description": "An introduction to graph theory and combinatorial analysis. The emphasis is on solving applied problems rather than on theorems and proofs. Techniques used in problem solving include generating functions, recurrence relations, and network flows. This course develops the type of mathematical thinking that is fundamental to computer science and operations research.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 210,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 211,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "AMS",
+        "courseNum": 361,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 303,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab905448310756e31c9dc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab905448310756e31c9e2"
+  },
+  "title": "Survey of Probability and Statistics",
+  "subject": "AMS",
+  "courseNum": 310,
+  "description": "A survey of data analysis, probability theory, and statistics. Stem and leaf displays, box plots, schematic plots, fitting straight line relationships, discrete and continuous probability distributions, conditional distributions, binomial distribution, normal and t distributions, confidence intervals, and significance tests. May not be taken for credit in addition to ECO 320 . This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 161,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 132,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 127,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab905448310756e31c9e3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab905448310756e31ca04"
+  },
+  "title": "Numerical Analysis",
+  "subject": "AMS",
+  "courseNum": 326,
+  "description": "Direct and indirect methods for the solution of linear and nonlinear equations. Computation of eigenvalues and eigenvectors of matrices. Quadrature, differentiation, and curve fitting. Numerical solution of ordinary and partial differential equations. May not be taken for credit in addition to CIV 350 or MEC 320 .",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "CSE",
+        "courseNum": 101,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 161,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab905448310756e31ca21"
+  },
+  "title": "Applied Calculus IV: Differential Equations",
+  "subject": "AMS",
+  "courseNum": 361,
+  "description": "Homogeneous and inhomogeneous linear differential equations; systems of linear differential equations; solution with power series and Laplace transforms; partial differential equations and Fourier series. May not be taken for credit in addition to the equivalent MAT 303 .",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "AMS",
+        "courseNum": 161,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 127,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "MAT",
+        "courseNum": 132,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "STEM+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab905448310756e31ca22"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31ca45"
+  },
+  "title": "Undergraduate Teaching Practicum",
+  "subject": "AMS",
+  "courseNum": 475,
+  "description": "Students assist the faculty in teaching by conducting recitation or laboratory sections that supplement a lecture course. The student receives regularly scheduled supervision from the faculty advisor.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": true,
+  "prerequisiteClassStandings": [
+    "U4"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "EXP+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca46"
+      }
+    },
+    {
+      "sbc": "SPK",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca47"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31ca4f"
+  },
+  "title": "Research in Applied Mathematics",
+  "subject": "AMS",
+  "courseNum": 487,
+  "description": "An independent research project with faculty supervision. Permission to register requires a B average and the agreement of a faculty member to supervise the research.",
+  "credits": [
+    0
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": true,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "EXP+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca50"
+      }
+    },
+    {
+      "sbc": "WRTD",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca51"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31ca60"
+  },
+  "title": "Introduction to American Government",
+  "subject": "POL",
+  "courseNum": 102,
+  "description": "What the informed citizen and specialist should know about the organization of American government, including the Constitution and what it means today, the Congress, political parties, pressure groups, growth of the Presidency, the Supreme Court, judicial review, federalism, separation of powers, and the Bill of Rights. May not be taken for credit in addition to POL 105.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SBS",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca61"
+      }
+    },
+    {
+      "sbc": "USA",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca62"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31ca69"
+  },
+  "title": "Introduction to Statistical Methods in Political Science",
+  "subject": "POL",
+  "courseNum": 201,
+  "description": "Elementary statistical methods in empirical political science, focusing on the analysis of public opinion, survey research designs, sampling, and probability. The course considers the application of descriptive and inferential statistics to testing hypotheses on various political issues. May not be taken for credit after any other course that satisfies the major¿s methodology requirement. This course has been designated as a High Demand/Controlled Access (HD/CA) course. Students registering for HD/CA courses for the first time will have priority to do so.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "QPS",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca6a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31ca6d"
+  },
+  "title": "Modern Latin America",
+  "subject": "POL",
+  "courseNum": 214,
+  "description": "An introduction to the major themes in the history of modern Latin America, from the early nineteenth century to the present. Students will gain a deeper understanding of some of the central historical themes that have shaped Latin American society and politics since achieving independence, thus providing the basis for making sound observations and judgments about the political, economic, social, and cultural realities affecting Latin America today. The class advances chronologically as well as thematically, covering topics such as nationalism, political economy, U.S.-Latin American relations, revolutionary & counterrevolutionary struggle, and cultural practices. Lectures approach the hemisphere comparatively, drawing similarities and differences between different nation-states and regions.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "GLO",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca6e"
+      }
+    },
+    {
+      "sbc": "SBS",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca6f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31ca72"
+  },
+  "title": "History of U.S.-Latin American Relations",
+  "subject": "POL",
+  "courseNum": 216,
+  "description": "An examination of the impact of U.S. economic and political relations with Latin America from the mid-19th century to the present. The course considers changes in American policy toward Latin America, as well as the varying responses of Latin American nations to U.S. intervention and influence.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "GLO",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca73"
+      }
+    },
+    {
+      "sbc": "SBS",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31ca74"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31caba"
+  },
+  "title": "U.S. Congress",
+  "subject": "POL",
+  "courseNum": 323,
+  "description": "An examination of the most powerful legislative institution in America. The historical background of Congress is examined along with its internal organization, rules, and relationship to the rest of government and to the world outside Washington.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U2"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31cabb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31cac2"
+  },
+  "title": "Civil Liberties and Civil Rights",
+  "subject": "POL",
+  "courseNum": 325,
+  "description": "A systematic treatment of leading Supreme Court decisions in such areas as freedom of speech, the press, and religion; the rights of criminal defendants; voting rights; the right to privacy; and discrimination on grounds of race, sex, poverty, illegitimacy, and alienage.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U2"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31cac3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab906448310756e31caca"
+  },
+  "title": "Criminal Law",
+  "subject": "POL",
+  "courseNum": 328,
+  "description": "A survey of substantive and procedural criminal law as it applies to traditional and contemporary penal issues, including a review of relevant U.S. and New York constitutional, statutory, and case law provisions.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [
+    "U2"
+  ],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "SBS+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab906448310756e31cacb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab90b448310756e31d206"
+  },
+  "title": "Philosophy of War and Peace (III)",
+  "subject": "PHI",
+  "courseNum": 367,
+  "description": "An investigation into the philosophical issues raised by war and peace. Topics may include theories of just war, the relationship between authority, state power and war, and the relationship between reason and the violent nature of history. The question of the origins, perseverance, and need of war, as well as what is peace and how it may be attained will be considered through the study of philosophers such as Plato, Aquinas, Kant, Hegel, Marx, William James, Hannah Arendt, and contemporary thinkers.",
+  "credits": [
+    3
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": true,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [
+    {
+      "sbc": "CER",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab90b448310756e31d207"
+      }
+    },
+    {
+      "sbc": "HFA+",
+      "partialFulfillment": false,
+      "_id": {
+        "$oid": "691ab90b448310756e31d208"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691ab904448310756e31c948"
+  },
+  "title": "Econometrics",
+  "subject": "ECO",
+  "courseNum": 321,
+  "description": "The application of mathematical and statistical methods to economic theory. Topics include the concept of an explanatory economic model, multiple regression, hypothesis testing, simultaneous equation models, and estimating techniques. Emphasis is placed on the application of econometric studies.",
+  "credits": [
+    4
+  ],
+  "version": {
+    "semester": "Fall",
+    "semesterOrder": 4,
+    "year": 2025
+  },
+  "departmentPermissionRequired": false,
+  "prerequisiteClassStandings": [],
+  "prerequisiteMajors": [],
+  "prerequisiteCourses": [
+    [
+      {
+        "subject": "ECO",
+        "courseNum": 320,
+        "minGrade": "C",
+        "higher": false
+      },
+      {
+        "subject": "AMS",
+        "courseNum": 310,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "ECO",
+        "courseNum": 110,
+        "minGrade": "C",
+        "higher": false
+      }
+    ],
+    [
+      {
+        "subject": "ECO",
+        "courseNum": 111,
+        "minGrade": "C",
+        "higher": false
+      }
+    ]
+  ],
+  "corequisiteCourses": [],
+  "antirequisiteCourses": [],
+  "sbcsSatisfied": [],
+  "__v": 0
+}]

@@ -26,3 +26,12 @@ Thumbs.db
 
 # Original installation manual containing credentials
 C4-installation-manual.md
+# User datasets and student records
+backend/yaml/testUsers.yaml
+backend/yaml/users1.yaml
+backend/yaml/users2.yaml
+backend/tests/degreeRequirementFixtures/students.json
+backend/tests/degreeRequirementFixtures/students.yaml
+
+# Seed data containing personal information
+backend/seeds/seedDummyData.js

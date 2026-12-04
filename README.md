@@ -60,6 +60,11 @@ This portfolio entry highlights my individual engineering contributions within t
 
 Database credentials, authentication secrets, and private environment configurations are excluded from the public portfolio.
 
+Private user datasets and seed files containing personal
+information have been excluded from this portfolio repository.
+Some database initialization procedures and tests may require
+replacement sample data.
+
 ## Project Status
 
 Completed academic software engineering project, Fall 2025.

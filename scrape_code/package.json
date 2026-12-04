@@ -1,0 +1,18 @@
+{
+  "name": "scrape_code",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "scrape:prefix": "node src/cli.js prefix",
+    "scrape:type": "node src/cli.js type"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "node-fetch": "^3.3.2"
+  }
+}
